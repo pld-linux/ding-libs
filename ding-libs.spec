@@ -12,14 +12,13 @@
 Summary:	"Ding is not GLib" assorted utility libraries
 Summary(pl.UTF-8):	"Ding is not GLib" - niepowiązane ze sobą biblioteki narzędzi
 Name:		ding-libs
-Version:	0.6.1
+Version:	0.6.2
 # NOTE: do not decrease Release on Version change, unless ALL subpackage versions have been increased too
-Release:	6
+Release:	7
 License:	GPL v3+ (basicobjects), LGPL v3+ (collection, dhash, ini, path_utils, ref_array)
 Group:		Libraries
 Source0:	https://releases.pagure.org/SSSD/ding-libs/%{name}-%{version}.tar.gz
-# Source0-md5:	141ffba92d7703b7efc2595971305de7
-Patch0:		%{name}-test-regex-glibc.patch
+# Source0-md5:	6252ff1358b91f23444b9586695ef4f9
 URL:		https://pagure.io/SSSD/ding-libs
 BuildRequires:	autoconf >= 2.50
 BuildRequires:	automake
@@ -298,7 +297,6 @@ Statyczna biblioteka libref_array.
 
 %prep
 %setup -q
-%patch -P0 -p1
 
 %build
 %configure \
