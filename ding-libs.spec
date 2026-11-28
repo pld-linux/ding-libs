@@ -17,9 +17,10 @@ Version:	0.6.2
 Release:	7
 License:	GPL v3+ (basicobjects), LGPL v3+ (collection, dhash, ini, path_utils, ref_array)
 Group:		Libraries
-Source0:	https://releases.pagure.org/SSSD/ding-libs/%{name}-%{version}.tar.gz
+#Source0Download: https://github.com/SSSD/ding-libs/releases
+Source0:	https://github.com/SSSD/ding-libs/releases/download/%{version}/%{name}-%{version}.tar.gz
 # Source0-md5:	6252ff1358b91f23444b9586695ef4f9
-URL:		https://pagure.io/SSSD/ding-libs
+URL:		https://github.com/SSSD/ding-libs
 BuildRequires:	autoconf >= 2.50
 BuildRequires:	automake
 BuildRequires:	check-devel >= 0.9.5
@@ -320,9 +321,9 @@ rm -rf $RPM_BUILD_ROOT
 # We will copy them directly from the source directory
 # for packaging
 %{__rm} \
-    $RPM_BUILD_ROOT%{_docdir}/ding-libs/README.* \
-    $RPM_BUILD_ROOT%{_docdir}/ding-libs/examples/dhash_example.c \
-    $RPM_BUILD_ROOT%{_docdir}/ding-libs/examples/dhash_test.c
+	$RPM_BUILD_ROOT%{_docdir}/ding-libs/README.* \
+	$RPM_BUILD_ROOT%{_docdir}/ding-libs/examples/dhash_example.c \
+	$RPM_BUILD_ROOT%{_docdir}/ding-libs/examples/dhash_test.c
 
 # Remove document install script. RPM is handling this
 %{__rm} -f */doc/html/installdox
